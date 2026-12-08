@@ -7,7 +7,6 @@ node_modules/
 *.key
 
 # Local development files
-README.md
 BROWSER-FLOW.md
 package.json
 tests/
