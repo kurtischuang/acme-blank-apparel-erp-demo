@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+*.log
+.env
+.env.*
+*.pem
+*.key
+
+# Local development files
+README.md
+BROWSER-FLOW.md
+package.json
+tests/
